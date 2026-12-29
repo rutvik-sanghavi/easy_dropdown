@@ -1,6 +1,7 @@
 ## 1.4.3
 
-- Updated the repository, issue tracker, and README image links to the new GitHub location, `rutvik-sanghavi/easy_dropdown`. No code changes.
+- Updated the repository, issue tracker, and README image links to the new GitHub location, `rutvik-sanghavi/easy_dropdown`.
+- Added support for `equatable` 3. Version 2.0.5 and newer still works.
 
 ## 1.4.2
 
