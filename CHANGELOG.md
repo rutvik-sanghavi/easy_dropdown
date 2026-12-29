@@ -1,3 +1,7 @@
+## 1.4.3
+
+- Updated the repository, issue tracker, and README image links to the new GitHub location, `rutvik-sanghavi/easy_dropdown`. No code changes.
+
 ## 1.4.2
 
 - Remove print statements
